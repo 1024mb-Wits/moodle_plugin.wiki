@@ -1,0 +1,71 @@
+This page provides a description of the software architecture and design according to our current system and current client requirements.
+
+## High- level overview of the system
+
+_insert description of 3-tier architecture?_
+
+## High level sections of the system
+
+_insert high level sections?_
+
+## Architectural Viewpoints
+
+###  4 + 1 Architectural View Model
+
+Below we describe our system architecture in terms of the viewpoints that comprise the 4+1 Architecture View model.
+
+**Logical View**
+
+The logical view supports the functionality (or services) that the system should provide to its users. It includes the decomposition of the system into key abstractions in the form of objects and classes, which make use of inheritance and encapsulation.
+
+The actors in our system include lecturers, students, and the moodle plugin. The Moodle plugin involves the use of the HTML widget for tree construction and editing, as well as question types. Therefore, the list of objects in our system is as follows:
+
+**_INSERT CLASSES AND OBJECTS ETC_**
+
+Our users, the lecturers and students, will have the following functionality provided to them:
+
+Lecturer:
+
+* The lecturer will be able to create a new question of type AVL
+* The lecturer will be able to alter the settings of the question they create; they will be able to choose what the question content actually is in terms of theory.
+* The lecturer will be able to construct and edit an AVL tree using the HTML widget provided by the plugin
+* The lecturer will be able to add the question they have created to quizzes or assessments on Moodle.
+
+Student:
+
+* The student will be able to construct and edit trees as well as the information (such as height of nodes) on the trees using the HTML widget. Their answers will then be recorded, and automatically marked by the plugin upon assignment submission
+
+The class diagram below depicts how the objects of the system interact to provide this functionality to the users. 
+
+**_INSERT STATE OR CLASS DIAGRAM_**
+
+**Development View**
+
+The development view of software architecture is concerned with how the software itself is organised from the point of view of the programmers. The software is decomposed into subsystems containing interfaces. This view describes the components of the software and how they interact. 
+
+**_ADD SOFTWARE DECOMP_**
+**_INSERT COMPONENT DIAGRAM_**
+
+**Process View**
+
+The process view focuses on the system processes and how they communicate. It takes into account some non-functional requirements, as it is concerned with how the system behaves when running. 
+
+**_INSERT DESCRIPTION_**
+**_INSERT ACTIVITY OR SEQUENCE DIAGRAM_**
+
+**Physical View**
+
+The physical view is concerned with the physical aspects of the system: how it is physically distributed, how the distributed parts are physically connected, and how the software is mapped to the hardware. This relates to the system engineer’s point of view of the system.
+
+**_INSERT DESCRIPTION_**
+**_INSERT DEPLOYMENT DIAGRAM_**
+
+
+**Scenarios or Use Case View**
+
+This view uses the use cases (the way that roles interact with the system to achieve goals) to describe the system architecture.
+
+**_INSERT DESCRIPTION_**
+**_INSERT USE CASE DIAGRAM_**
+
+
