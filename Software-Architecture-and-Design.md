@@ -35,9 +35,10 @@ Student:
 
 * The student will be able to construct and edit trees as well as the information (such as height of nodes) on the trees using the HTML widget. Their answers will then be recorded, and automatically marked by the plugin upon assignment submission
 
-The class diagram below depicts how the objects of the system interact to provide this functionality to the users. 
+The state diagram below depicts how the objects of the system interact to provide this functionality to the users. 
 
-**_INSERT STATE OR CLASS DIAGRAM_**
+![State Diagram drawio (1)](https://user-images.githubusercontent.com/101238947/167218635-5a4cec2e-742e-4c61-a456-c386a9b89d29.png)
+
 
 **Development View**
 
@@ -52,8 +53,7 @@ The process view focuses on the system processes and how they communicate. It ta
 
 **_INSERT DESCRIPTION_**
 
-
-![activity attempt (1) drawio](https://user-images.githubusercontent.com/101238947/167206283-cff8a340-be3e-4a2c-aeba-8eed598e4649.png)
+![activity attempt (1) drawio (1)](https://user-images.githubusercontent.com/101238947/167218909-50f2eeee-78e6-4af5-a1db-432de1287d82.png)
 
 
 **Physical View**
