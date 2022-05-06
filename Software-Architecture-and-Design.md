@@ -1,6 +1,6 @@
 This page provides a description of the software architecture and design according to our current system and current client requirements.
 
-## High- level overview of the system
+## High level overview of the system
 
 _insert description of 3-tier architecture?_
 
@@ -10,11 +10,11 @@ _insert high level sections?_
 
 ## Architectural Viewpoints
 
-###  4 + 1 Architectural View Model
+## 4 + 1 Architectural View Model
 
 Below we describe our system architecture in terms of the viewpoints that comprise the 4+1 Architecture View model.
 
-**Logical View**
+### Logical View
 
 The logical view supports the functionality (or services) that the system should provide to its users. It includes the decomposition of the system into key abstractions in the form of objects and classes, which make use of inheritance and encapsulation.
 
@@ -40,14 +40,14 @@ The state diagram below depicts how the objects of the system interact to provid
 ![State Diagram drawio (1)](https://user-images.githubusercontent.com/101238947/167218635-5a4cec2e-742e-4c61-a456-c386a9b89d29.png)
 
 
-**Development View**
+## Development View
 
 The development view of software architecture is concerned with how the software itself is organised from the point of view of the programmers. The software is decomposed into subsystems containing interfaces. This view describes the components of the software and how they interact. 
 
 **_ADD SOFTWARE DECOMP_**
 **_INSERT COMPONENT DIAGRAM_**
 
-**Process View**
+## Process View
 
 The process view focuses on the system processes and how they communicate. It takes into account some non-functional requirements, as it is concerned with how the system behaves when running. 
 
@@ -56,12 +56,14 @@ The process view focuses on the system processes and how they communicate. It ta
 ![activity attempt (1) drawio (1)](https://user-images.githubusercontent.com/101238947/167218909-50f2eeee-78e6-4af5-a1db-432de1287d82.png)
 
 
-**Physical View**
+## Physical View
 
 The physical view is concerned with the physical aspects of the system: how it is physically distributed, how the distributed parts are physically connected, and how the software is mapped to the hardware. This relates to the system engineer’s point of view of the system.
 
 **_INSERT DESCRIPTION_**
 **_INSERT DEPLOYMENT DIAGRAM_**
+
+![deployment diagram drawio](https://user-images.githubusercontent.com/101238947/167224387-a943385c-0006-4d26-b2e0-8583cf588c00.png)
 
 
 **Scenarios or Use Case View**
