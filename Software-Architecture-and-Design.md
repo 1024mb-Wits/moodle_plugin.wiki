@@ -18,7 +18,7 @@ Below we describe our system architecture in terms of the viewpoints that compri
 
 The logical view supports the functionality (or services) that the system should provide to its users. It includes the decomposition of the system into key abstractions in the form of objects and classes, which make use of inheritance and encapsulation.
 
-The actors in our system include lecturers, students, and the moodle plugin. The Moodle plugin involves the use of the HTML widget for tree construction and editing, as well as question types. Therefore, the list of objects in our system is as follows:
+The actors in our system include lecturers, students, and the Moodle plugin. The Moodle plugin involves the use of the HTML widget for tree construction and editing, as well as question types. A renderer is also involved in this 
 
 **_INSERT CLASSES AND OBJECTS ETC_**
 
@@ -40,10 +40,11 @@ The state diagram below depicts how the objects of the system interact to provid
 ![State Diagram drawio (1) drawio (2)](https://user-images.githubusercontent.com/101238947/167304590-2172928e-1f3a-40fa-b17f-aca5de57a5b9.png)
 
 
-
 ## Development View
 
 The development view of software architecture is concerned with how the software itself is organised from the point of view of the programmers. The software is decomposed into subsystems containing interfaces. This view describes the components of the software and how they interact. 
+
+The following component diagram depicts the development view of the system.
 
 **_ADD SOFTWARE DECOMP_**
 **_INSERT COMPONENT DIAGRAM_**
@@ -52,7 +53,7 @@ The development view of software architecture is concerned with how the software
 
 The process view focuses on the system processes and how they communicate. It takes into account some non-functional requirements, as it is concerned with how the system behaves when running. 
 
-**_INSERT DESCRIPTION_**
+The following **activity diagram** depicts a process view of the system; it shows the processes of the system through activities performed by the system.
 
 ![activity attempt (1) drawio (1)](https://user-images.githubusercontent.com/101238947/167218909-50f2eeee-78e6-4af5-a1db-432de1287d82.png)
 
@@ -61,8 +62,7 @@ The process view focuses on the system processes and how they communicate. It ta
 
 The physical view is concerned with the physical aspects of the system: how it is physically distributed, how the distributed parts are physically connected, and how the software is mapped to the hardware. This relates to the system engineer’s point of view of the system.
 
-**_INSERT DESCRIPTION_**
-**_INSERT DEPLOYMENT DIAGRAM_**
+The following **deployment diagram** depicts the physical view of the system:
 
 ![deployment diagram drawio](https://user-images.githubusercontent.com/101238947/167224387-a943385c-0006-4d26-b2e0-8583cf588c00.png)
 
@@ -70,9 +70,6 @@ The physical view is concerned with the physical aspects of the system: how it i
 ### Scenarios or Use Case View
 
 This view uses the use cases (the way that roles interact with the system to achieve goals) to describe the system architecture.
-
-**_INSERT DESCRIPTION_**
-**_INSERT USE CASE DIAGRAM_**
 
 ![use cases moodle no html drawio](https://user-images.githubusercontent.com/101238947/167304001-6ea71437-1f2b-49c3-af98-1418b31c3432.png)
 
