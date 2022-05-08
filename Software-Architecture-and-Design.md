@@ -71,5 +71,6 @@ The following **deployment diagram** depicts the physical view of the system:
 
 This view uses the use cases (the way that roles interact with the system to achieve goals) to describe the system architecture.
 
-![use cases moodle no html drawio](https://user-images.githubusercontent.com/101238947/167304001-6ea71437-1f2b-49c3-af98-1418b31c3432.png)
+
+![use cases include](https://user-images.githubusercontent.com/101238947/167316985-66e28339-5481-411a-9354-8bc2bf3cbf48.png)
 
