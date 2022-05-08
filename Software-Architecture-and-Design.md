@@ -37,7 +37,8 @@ Student:
 
 The state diagram below depicts how the objects of the system interact to provide this functionality to the users. 
 
-![State Diagram drawio (1)](https://user-images.githubusercontent.com/101238947/167218635-5a4cec2e-742e-4c61-a456-c386a9b89d29.png)
+![State Diagram drawio (1) drawio (2)](https://user-images.githubusercontent.com/101238947/167304590-2172928e-1f3a-40fa-b17f-aca5de57a5b9.png)
+
 
 
 ## Development View
@@ -66,11 +67,12 @@ The physical view is concerned with the physical aspects of the system: how it i
 ![deployment diagram drawio](https://user-images.githubusercontent.com/101238947/167224387-a943385c-0006-4d26-b2e0-8583cf588c00.png)
 
 
-**Scenarios or Use Case View**
+### Scenarios or Use Case View
 
 This view uses the use cases (the way that roles interact with the system to achieve goals) to describe the system architecture.
 
 **_INSERT DESCRIPTION_**
 **_INSERT USE CASE DIAGRAM_**
 
+![use cases moodle no html drawio](https://user-images.githubusercontent.com/101238947/167304001-6ea71437-1f2b-49c3-af98-1418b31c3432.png)
 
