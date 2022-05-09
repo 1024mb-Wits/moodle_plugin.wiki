@@ -77,11 +77,18 @@ The state diagram below depicts how the objects of the system interact to provid
 
 The development view of software architecture is concerned with how the software itself is organised from the point of view of the programmers. The software is decomposed into subsystems containing interfaces. This view describes the components of the software and how they interact. 
 
+Our system comprises of the following components and interfaces:
+
+* Web browser: requires the Moodle plugin, which will use the renderer to display items to the users (lecturers and students)
+* Moodle Tree plugin: uses MySQL database for storage of information such as question types, question settings, model answers, student answers et cetera. The plugin requires this database to work; without it it cannot process the necessary information for generating questions, and it cannot store tree information.
+* Renderer: The renderer will be used to interpret or process the tree widget and any information in them to display them correctly as well as obtain the information from student trees for marking.|
+* MySQL database: storage of information such as question types, question settings, model answers, student answers et cetera.
+
 Component diagrams, which are structural diagrams, include components (modular aspects of the system), interfaces, and subsystems.
 The component diagram below depicts the decomposition of our software system into these components and interfaces.
 
-**_ADD SOFTWARE DECOMP_**
-**_INSERT COMPONENT DIAGRAM_**
+![component diagram drawio](https://user-images.githubusercontent.com/101238947/167402087-76bea964-9b0d-4433-9b01-6b23e94dd16f.png)
+
 
 ## Process View
 
