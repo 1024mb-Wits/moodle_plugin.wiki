@@ -10,9 +10,12 @@ Our software architecture style is a multi-tier style with 3 tiers. These 3 tier
 
 * **The database tier:** This tier handles the storage and retrieval of the data and involves the back-end database and database management system. In our system, we use a MySQL database and php to store and retrieve data. The data we are storing includes question settings, model answers to assessment questions, student answers, strings defining the structure of trees build and more.
 
-The diagram below describes a high level overview of our software architecture.
+The diagrams below describes a high level overview of our software architecture.
 
 ![high level overview drawio](https://user-images.githubusercontent.com/101238947/167331306-58cc957c-08c7-4423-b1b0-8ce69d0a677c.png)
+
+![high level overview drawio](https://user-images.githubusercontent.com/101238947/167405368-cb360a5f-a9f9-4507-bec9-f76a1b253f77.png)
+
 
 This diagrams depicts the users, lecturers and students, and how they interact with the front end (which uses HTML, CSS and Javascript to be displayed correctly) and the SQL databases in the back end. For lecturers, when creating a question the database provides information about question types and stores information about the settings of the question. When students interact with the question provided by the lecturer, they use the tree widget. Their answer will be stored in the SQL database, as will their result when it has been produced by the automatic marking within the plugin. 
 ## Architectural Viewpoints
