@@ -6,9 +6,9 @@ Our software architecture style is a multi-tier style with 3 tiers. These 3 tier
 
 * **The presentation tier:** This tier handles the user interface. It is displayed on the client's browser. This would include our HTML tree widget (which uses CSS for styling).
 
-* **The application/logic tier:** This tier handles the logic of the system. It includes middle-layer software such as Node.js (which we will be using) that processes content and handles client requests. This tier incudes the Javascript files that we will be using to integrate our tree widget into Moodle.
+* **The application/logic tier:** This tier handles the logic of the system. It includes middle-layer software such as Node.js (which we will be using) that processes content and handles client requests. This tier incudes the JavaScript files that we will be using to integrate our tree widget into Moodle.
 
-* **The database tier:** This tier handles the storage and retrieval of the data and involves the back-end database and database management system. In our system, we use a mysql database and php to store and retrieve data. The data we are storing includes question settings, model answers to assessment questions, student answers, strings defining the structure of trees build and more.
+* **The database tier:** This tier handles the storage and retrieval of the data and involves the back-end database and database management system. In our system, we use a MySQL database and php to store and retrieve data. The data we are storing includes question settings, model answers to assessment questions, student answers, strings defining the structure of trees build and more.
 
 The diagram below describes a high level overview of our software architecture.
 
