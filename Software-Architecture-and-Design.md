@@ -57,7 +57,7 @@ Lecturer:
 
 * The lecturer will be able to add the question they have created to quizzes or assessments on Moodle.
 
-In later sprints, the plugin will automatically mark any answers submitted by the student.
+In later sprints, the plugin will automatically mark any answers submitted by the student, though **this functionality is not yet supported and is therefore not represented in our UML diagrams.**
 
 Student:
 
@@ -73,7 +73,8 @@ The student will be able to construct and edit trees by having the following act
 
 The state diagram below depicts how the objects of the system interact to provide this functionality to the users. 
 
-![State Diagram drawio (1) drawio (2)](https://user-images.githubusercontent.com/101238947/167304590-2172928e-1f3a-40fa-b17f-aca5de57a5b9.png)
+![Current state diagram drawio](https://user-images.githubusercontent.com/101238947/169575215-d50a7d96-973a-4dfa-8b72-1c1a5c4dde20.png)
+
 
 
 ## Development View
