@@ -14,7 +14,8 @@ The diagrams below describe a high level overview of our software architecture.
 
 ![high level overview drawio](https://user-images.githubusercontent.com/101238947/167331306-58cc957c-08c7-4423-b1b0-8ce69d0a677c.png)
 
-![high level overview pt 2 drawio](https://user-images.githubusercontent.com/101238947/169707127-9fb344d5-e827-4dde-9dbd-1616cfd388d1.png)
+![high level overview pt 2 drawio (1)](https://user-images.githubusercontent.com/101238947/169707255-099ac9f6-c561-4436-8812-7b258a1d5e8b.png)
+
 
 
 
