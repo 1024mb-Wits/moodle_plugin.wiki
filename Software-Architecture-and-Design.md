@@ -1,4 +1,4 @@
-This page provides a description of the software architecture and design according to our current system and current client requirements.
+This page describes the software architecture and design according to our current system and current client requirements.
 
 ## High level overview of the system and high level sections of the system
 
@@ -6,18 +6,19 @@ Our software architecture style is a multi-tier style with 3 tiers. These 3 tier
 
 * **The presentation tier:** This tier handles the user interface. It is displayed on the client's browser. This would include our HTML tree widget (which uses CSS for styling).
 
-* **The application/logic tier:** This tier handles the logic of the system. It includes middle-layer software such as Node.js (which we will be using) that processes content and handles client requests. This tier incudes the JavaScript files that we will be using to integrate our tree widget into Moodle.
+* **The application/logic tier:** This tier handles the logic of the system. It includes middle-layer software such as Node.js (which we will be using) that processes content and handles client requests. This tier includes the JavaScript files that will be used to integrate our tree widget into Moodle.
 
-* **The database tier:** This tier handles the storage and retrieval of the data and involves the back-end database and database management system. In our system, we use a MySQL database and php to store and retrieve data. The data we are storing includes question settings, model answers to assessment questions, student answers, strings defining the structure of trees build and more.
+* **The database tier:** This tier handles the storage and retrieval of the data and involves the back-end database and database management system. In our system, we use a MySQL database and PHP to store and retrieve data. The data we are storing includes question settings, model answers to assessment questions, student answers, strings defining the structure of trees built and more.
 
-The diagrams below describes a high level overview of our software architecture.
+The diagrams below describe a high level overview of our software architecture.
 
 ![high level overview drawio](https://user-images.githubusercontent.com/101238947/167331306-58cc957c-08c7-4423-b1b0-8ce69d0a677c.png)
 
-![high level overview drawio](https://user-images.githubusercontent.com/101238947/167405368-cb360a5f-a9f9-4507-bec9-f76a1b253f77.png)
+![high level overview pt 2 drawio](https://user-images.githubusercontent.com/101238947/169707127-9fb344d5-e827-4dde-9dbd-1616cfd388d1.png)
 
 
-This diagrams depicts the users, lecturers and students, and how they interact with the front end (which uses HTML, CSS and Javascript to be displayed correctly) and the SQL databases in the back end. For lecturers, when creating a question the database provides information about question types and stores information about the settings of the question. When students interact with the question provided by the lecturer, they use the tree widget. Their answer will be stored in the SQL database, as will their result when it has been produced by the automatic marking within the plugin. 
+
+These diagrams depict the users, lecturers and students, and how they interact with the front end (which uses HTML, CSS and JavaScript to be displayed correctly) and the SQL databases in the back end. For lecturers, when creating a question the database provides information about question types and stores information about the settings of the question. When students interact with the question provided by the lecturer, they use the tree widget. Their answer will be stored in the SQL database, as will their result when it has been produced by the automatic marking within the plugin. 
 ## Architectural Viewpoints
 
 ## 4 + 1 Architectural View Model
@@ -34,7 +35,7 @@ The decomposition of our software system into classes and objects is as follows:
 
 | Classes | Class description |
 | ------- | ------------------------------ |
-|Tree widget | The tree widget itself provides functions that allow for the users to construct and edit AVL trees.|
+|Tree widget | The tree widget itself provides functions that allow the users to construct and edit AVL trees.|
 | Question type AVL | This will be a question subtype for the direct use of creating questions based on AVL trees.|
 | Renderer | The renderer will be used to interpret or process the tree widget and any information in them to display them correctly as well as obtain the information from student trees for marking.|
 | Lecturer | The lecturer will be able to create instances of the question type AVL class to create questions for assessments. They will interact with the tree widget to construct trees for questions as well.|
@@ -46,7 +47,7 @@ in detail, our users, the lecturers and students, will have the following functi
 Lecturer:
 
 * The lecturer will be able to create a new question of type AVL.
-* The lecturer will be able to alter the settings of the question they create; they will be able to choose what the question content actually is in terms of theory.
+* The lecturer will be able to alter the settings of the question they create; they will be able to choose what the question content is in terms of theory.
 * The lecturer will be able to construct and edit an AVL tree using the HTML widget provided by the plugin. The actions they can perform include:
 
 - adding nodes to the canvas
@@ -81,10 +82,10 @@ The state diagram below depicts how the objects of the system interact to provid
 
 The development view of software architecture is concerned with how the software itself is organised from the point of view of the programmers. The software is decomposed into subsystems containing interfaces. This view describes the components of the software and how they interact. 
 
-Our system comprises of the following components and interfaces:
+Our system comprises the following components and interfaces:
 
 * Web browser: requires the Moodle plugin, which will use the renderer to display items to the users (lecturers and students)
-* Moodle Tree plugin: uses MySQL database for storage of information such as question types, question settings, model answers, student answers et cetera. The plugin requires this database to work; without it it cannot process the necessary information for generating questions, and it cannot store tree information.
+* Moodle Tree plugin: uses MySQL database for storage of information such as question types, question settings, model answers, student answers et cetera. The plugin requires this database to work; without it, it cannot process the necessary information for generating questions, and it cannot store tree information.
 * Renderer: The renderer will be used to interpret or process the tree widget and any information in them to display them correctly as well as obtain the information from student trees for marking.|
 * MySQL database: storage of information such as question types, question settings, model answers, student answers et cetera.
 
@@ -114,7 +115,7 @@ The following **deployment diagram**, which is a structural diagram, depicts the
 
 ### Scenarios or Use Case View
 
-This view uses the use cases (the way that roles interact with the system to achieve goals) to describe the system architecture. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users: for lecturers, that goal is to create a question for an assessment, and for students, that goal is to answer the question created. These goals are the base cases in our use case diagram. The diagram also depicts what use cases are included in those base cases; in other words, the use cases that are required in order for those bases cases to be complete.
+This view uses the use cases (the way that roles interact with the system to achieve goals) to describe the system architecture. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users: for lecturers, that goal is to create a question for an assessment, and for students, that goal is to answer the question created. These goals are the base cases in our use case diagram. The diagram also depicts what use cases are included in those base cases; in other words, the use cases that are required for those base cases to be complete.
 
 ![use cases include drawio (2)](https://user-images.githubusercontent.com/101238947/167328940-b90f382c-95d5-4dc6-9f34-2500dde64fe3.png)
 
