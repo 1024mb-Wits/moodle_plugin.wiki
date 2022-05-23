@@ -120,7 +120,8 @@ The following **deployment diagram**, which is a structural diagram, depicts the
 
 This view uses the use cases (the way that roles interact with the system to achieve goals) to describe the system architecture. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users: for lecturers, that goal is to create a question for an assessment, and for students, that goal is to answer the question created. These goals are the base cases in our use case diagram. The diagram also depicts what use cases are included in those base cases; in other words, the use cases that are required for those base cases to be complete.
 
-![use cases include drawio (2) drawio](https://user-images.githubusercontent.com/101238947/169796348-8ebae28a-de34-4037-9d51-01885e5d2e1b.png)
+![use cases include drawio (2) drawio (1)](https://user-images.githubusercontent.com/101238947/169797318-15e8afc6-5cd1-43c4-a48c-d2e364363b41.png)
+
 
 
 
