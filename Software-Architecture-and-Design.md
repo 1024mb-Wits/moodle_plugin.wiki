@@ -93,7 +93,7 @@ Our system comprises the following components and interfaces:
 Component diagrams, which are structural diagrams, include components (modular aspects of the system), interfaces, and subsystems.
 The component diagram below depicts the decomposition of our software system into these components and interfaces.
 
-![component diagram drawio](https://user-images.githubusercontent.com/101238947/167402087-76bea964-9b0d-4433-9b01-6b23e94dd16f.png)
+![component_diagram-new drawio](https://user-images.githubusercontent.com/101238947/169792971-bac5ad42-0aca-45f9-8ab9-b3547a5ae92d.png)
 
 
 ## Process View
