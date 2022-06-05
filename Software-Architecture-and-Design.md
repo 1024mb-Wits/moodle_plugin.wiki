@@ -1,6 +1,6 @@
 This page describes the software architecture and design according to our current system and current client requirements.
 
-## High level overview of the system and high level sections of the system
+## High-level overview of the system and high-level sections of the system
 
 Our software architecture style is a multi-tier style with 3 tiers. These 3 tiers are:
 
@@ -10,7 +10,7 @@ Our software architecture style is a multi-tier style with 3 tiers. These 3 tier
 
 * **The database tier:** This tier handles the storage and retrieval of the data and involves the back-end database and database management system. In our system, we use a MySQL database and PHP to store and retrieve data. The data we are storing includes question settings, model answers to assessment questions, student answers, strings defining the structure of trees built and more.
 
-The diagrams below describe a high level overview of our software architecture.
+The diagrams below describe a high-level overview of our software architecture.
 
 ![high level overview drawio](https://user-images.githubusercontent.com/101238947/167331306-58cc957c-08c7-4423-b1b0-8ce69d0a677c.png)
 
@@ -121,7 +121,8 @@ The following **deployment diagram**, which is a structural diagram, depicts the
 
 This view uses the use cases (the way that roles interact with the system to achieve goals) to describe the system architecture. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users: for lecturers, that goal is to create a question for an assessment, and for students, that goal is to answer the question created. These goals are the base cases in our use case diagram. The diagram also depicts what use cases are included in those base cases; in other words, the use cases that are required for those base cases to be complete.
 
-![use cases include drawio (2) drawio (2)](https://user-images.githubusercontent.com/101238947/169797429-1cb31ff9-0e87-4d68-b992-d6b1a08092c2.png)
+![USE CASE ABSO FIN drawio](https://user-images.githubusercontent.com/101238947/172074444-5dac1a05-0e03-4b66-81ea-cf4b1d5e3426.png)
+
 
 
 
