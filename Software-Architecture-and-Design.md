@@ -104,7 +104,8 @@ The process view focuses on the system processes and how they communicate. It ta
 In our system, we are mainly concerned with the processes involving the users: we are essentially describing the processes that 
 The following **activity diagram** depicts a process view of the system; it shows the processes of the system through activities performed by the system. Activity diagrams are behavioural diagrams.
 
-![current activity diagram drawio](https://user-images.githubusercontent.com/101238947/169581494-9cbdb2ef-7a3a-4c47-b386-7b4244626d77.png)
+![current activity diagram drawio (1)](https://user-images.githubusercontent.com/101238947/172074095-4823bcf7-1eb8-4c62-9d8a-9af3fc568665.png)
+
 
 
 ## Physical View
