@@ -230,4 +230,8 @@ As a lecturer, I can convert a tree created using the HTML widget into a string 
 
 As a lecturer, I can auto-generate a tree with a specific number of nodes on the HTML widget canvas, so that I can create a tree without having to add nodes and edges manually.
 
+As a student, I can enter the postorder, preorder, and inorder traversals of a tree into the widget to answer questions requiring those traversals.
 
+As a lecturer, I can choose to create a question of type "Construct a Tree Given Certain Nodes", in order to create a question that uses an auto-generated AVL tree.
+
+For more details, visit this project's [Taiga page](https://tree.taiga.io/project/rebekahvw-moodle-plugin-for-automated-assessment-in-data-structures/backlog).
