@@ -99,7 +99,8 @@ The component diagrams below depict the decomposition of our software system int
 
 **Sprint 4:**
 
-https://tree.taiga.io/project/rebekahvw-moodle-plugin-for-automated-assessment-in-data-structures/wiki/software-architecture-and-design
+![Sprint 4 component diagram drawio](https://user-images.githubusercontent.com/101238947/172082104-8ed39114-9a93-4d0a-8ab3-ca598a768530.png)
+
 
 
 ## Process View
