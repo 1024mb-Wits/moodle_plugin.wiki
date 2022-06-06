@@ -91,11 +91,15 @@ Our system comprises the following components and interfaces:
 * MySQL database: storage of information such as question types, question settings, model answers, student answers et cetera.
 
 Component diagrams, which are structural diagrams, include components (modular aspects of the system), interfaces, and subsystems.
-The component diagram below depicts the decomposition of our software system into these components and interfaces.
+The component diagrams below depict the decomposition of our software system into these components and interfaces.
+
+**Sprint 3:**
 
 ![component_diagram-new drawio (1)](https://user-images.githubusercontent.com/101238947/169793545-36f30913-f507-4413-aeef-391af7321c95.png)
 
+**Sprint 4:**
 
+https://tree.taiga.io/project/rebekahvw-moodle-plugin-for-automated-assessment-in-data-structures/wiki/software-architecture-and-design
 
 
 ## Process View
