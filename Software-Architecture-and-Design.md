@@ -124,7 +124,7 @@ This view uses the use cases (the way that roles interact with the system to ach
 ![USE CASE ABSO FIN drawio (2)](https://user-images.githubusercontent.com/101238947/172074522-5c3123cd-3f64-4002-b42c-242e7da4501f.png)
 
 
-#Previous Sprints Software Architecture
+# Previous Sprints Software Architecture
 
 If you wish to view diagrams from the sprints prior to the current sprint, you can find them on this project's [Taiga page](https://tree.taiga.io/project/rebekahvw-moodle-plugin-for-automated-assessment-in-data-structures/wiki/software-architecture-and-design).
 
