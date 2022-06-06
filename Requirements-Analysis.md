@@ -180,13 +180,13 @@ Tasks:
 
 ### Requirements
 
-**Add construction question type**
+* Add construction question type
 
-**Add properties question type**
+* Add properties question type
 
-**Add functionality to drag entire subtrees**
+* Add functionality to drag entire subtrees
 
-**Add functionality to delete entire subtrees**
+* Add functionality to delete entire subtrees
 
 The user stories for Sprint 3 are as follows:
 
@@ -210,3 +210,24 @@ As a lecturer, I can drag subtrees in the tree widget in order to place them whe
 As a student, I can delete subtrees from a tree in order to build my desired tree.
 
 As a lecturer, I can delete subtrees from a tree in order to build my desired tree.
+
+
+## Sprint 4
+
+### Requirements
+
+* Add height question with functionality to add height to nodes
+
+* Add auto-generation of trees
+
+* Add conversion of trees into string representation
+
+The sprint 4 user stories are as follows:
+
+As a student, I can click a node on the widget and add the height of the node, to answer a question requiring the height of the nodes in the tree.
+
+As a lecturer, I can convert a tree created using the HTML widget into a string representation in order to store the tree’s representation easily in the Moodle database.
+
+As a lecturer, I can auto-generate a tree with a specific number of nodes on the HTML widget canvas, so that I can create a tree without having to add nodes and edges manually.
+
+
