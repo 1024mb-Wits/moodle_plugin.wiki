@@ -19,11 +19,11 @@ The important human users of this system are lecturers and students. Lecturers s
 
 ### Requirements
 
-The plugin should allow lecturers to add questions to Moodle quizzes and test.
+* The plugin should allow lecturers to add questions to Moodle quizzes and test.
 
-The plugin should allow the lecturer to adjust question settings upon question creation.
+* The plugin should allow the lecturer to adjust question settings upon question creation.
 
-The plugin should allow students to delete and insert nodes in the tree. 
+* The plugin should allow students to delete and insert nodes in the tree. 
 
 
 The user stories for sprint 1 and their corresponding user acceptance tests are as follows (please note that the size point scale is from 1-5):
@@ -66,21 +66,21 @@ Tasks
 
 ### Requirements
 
-The plugin should allow students to move nodes to where they wish in the tree. 
+* The plugin should allow students to move nodes to where they wish in the tree. 
 
-The plugin should allow lecturers to move nodes to where they wish in the tree. 
+* The plugin should allow lecturers to move nodes to where they wish in the tree. 
 
-The plugin should allow students to change or insert the value of a node.
+* The plugin should allow students to change or insert the value of a node.
 
-The plugin should allow lecturers to change or insert the value of a node.
+* The plugin should allow lecturers to change or insert the value of a node.
 
-The plugin should allow students to add and delete edges in the tree. 
+* The plugin should allow students to add and delete edges in the tree. 
 
-The plugin should allow lecturers to add and delete edges in the tree. 
+* The plugin should allow lecturers to add and delete edges in the tree. 
 
-The plugin should allow students to delete nodes in the tree. 
+* The plugin should allow students to delete nodes in the tree. 
 
-The plugin should allow lecturers to delete nodes in the tree. 
+* The plugin should allow lecturers to delete nodes in the tree. 
 
 
 The user stories for sprint 2 and their corresponding user acceptance tests (UATs) and tasks are as follows (please note that the size point scale is from 1-5):
@@ -177,3 +177,36 @@ Tasks:
 
 
 ## Sprint 3
+
+### Requirements
+
+**Add construction question type**
+
+**Add properties question type**
+
+**Add functionality to drag entire subtrees**
+
+**Add functionality to delete entire subtrees**
+
+The user stories for Sprint 3 are as follows:
+
+#Construction
+
+As a lecturer I can create an AVL question of type “AVL Construction” so that I can test the students' knowledge of how to construct an AVL tree.
+
+#Properties
+
+As a lecturer I can create an AVL question of type “Properties” so that I can test the students knowledge of tree properties.
+
+#Subtrees
+
+
+As a student, I can drag subtrees in the tree widget in order to place them where I want them.
+
+As a lecturer, I can drag subtrees in the tree widget in order to place them where I want them.
+
+#Delete subtrees
+
+As a student, I can delete subtrees from a tree in order to build my desired tree.
+
+As a lecturer, I can delete subtrees from a tree in order to build my desired tree.
