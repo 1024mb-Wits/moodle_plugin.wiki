@@ -20,10 +20,10 @@ The important human users of this system are lecturers and students. Lecturers s
 ### Requirements
 
 The plugin should allow lecturers to add questions to Moodle quizzes and test.
+
 The plugin should allow the lecturer to adjust question settings upon question creation.
-The plugin should allow students to delete, insert and move nodes to where they wish in the tree. 
-The plugin should allow students to change or insert the value of a node, the node name, or the node height. 
-The plugin should mark all question types and return the marks to the lecturer. 
+
+The plugin should allow students to delete and insert nodes in the tree. 
 
 
 The user stories for sprint 1 and their corresponding user acceptance tests are as follows (please note that the size point scale is from 1-5):
@@ -63,6 +63,25 @@ Tasks
 •	Write HTML code that allows nodes to be inserted into the widget
 
 ## Sprint 2
+
+### Requirements
+
+The plugin should allow students to move nodes to where they wish in the tree. 
+
+The plugin should allow lecturers to move nodes to where they wish in the tree. 
+
+The plugin should allow students to change or insert the value of a node.
+
+The plugin should allow lecturers to change or insert the value of a node.
+
+The plugin should allow students to add and delete edges in the tree. 
+
+The plugin should allow lecturers to add and delete edges in the tree. 
+
+The plugin should allow students to delete nodes in the tree. 
+
+The plugin should allow lecturers to delete nodes in the tree. 
+
 
 The user stories for sprint 2 and their corresponding user acceptance tests (UATs) and tasks are as follows (please note that the size point scale is from 1-5):
 
@@ -155,8 +174,6 @@ UAT: Given that I am a lecturer, when I click on a node, I can edit it using the
 
 Tasks:
 •	Write HTML code for a pop up to be able to edit values.
-
-
 
 
 ## Sprint 3
