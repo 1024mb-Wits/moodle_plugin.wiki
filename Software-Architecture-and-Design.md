@@ -78,6 +78,15 @@ The state diagram below depicts how the objects of the system interact to provid
 ![Current state diagram drawio](https://user-images.githubusercontent.com/101238947/169575215-d50a7d96-973a-4dfa-8b72-1c1a5c4dde20.png)
 
 
+## Process View
+
+The process view focuses on the system processes and how they communicate. It takes into account some non-functional requirements, as it is concerned with how the system behaves when running. 
+In our system, we are mainly concerned with the processes involving the users: we are essentially describing the processes that 
+The following **activity diagram** depicts a process view of the system; it shows the processes of the system through activities performed by the system. Activity diagrams are behavioural diagrams.
+
+![current activity diagram drawio (1)](https://user-images.githubusercontent.com/101238947/172074095-4823bcf7-1eb8-4c62-9d8a-9af3fc568665.png)
+
+
 
 ## Development View
 
