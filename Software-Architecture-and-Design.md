@@ -86,6 +86,20 @@ The following **activity diagram** depicts a process view of the system; it show
 
 ![current activity diagram drawio (1)](https://user-images.githubusercontent.com/101238947/172074095-4823bcf7-1eb8-4c62-9d8a-9af3fc568665.png)
 
+## Physical View
+
+The physical view is concerned with the physical aspects of the system: how it is physically distributed, how the distributed parts are physically connected, and how the software is mapped to the hardware. This relates to the system engineer’s point of view of the system.
+
+The following **deployment diagram**, which is a structural diagram, depicts the physical view of our software system:
+
+![deployment diagram drawio](https://user-images.githubusercontent.com/101238947/167224387-a943385c-0006-4d26-b2e0-8583cf588c00.png)
+
+
+## Scenarios or Use Case View
+
+This view uses the use cases (the way that roles interact with the system to achieve goals) to describe the system architecture. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users: for lecturers, that goal is to create a question for an assessment, and for students, that goal is to answer the question created. These goals are the base cases in our use case diagram. The diagram also depicts what use cases are included in those base cases; in other words, the use cases that are required for those base cases to be complete.
+
+![USE CASE ABSO FIN drawio (2)](https://user-images.githubusercontent.com/101238947/172074522-5c3123cd-3f64-4002-b42c-242e7da4501f.png)
 
 
 ## Development View
@@ -110,32 +124,6 @@ The component diagrams below depict the decomposition of our software system int
 
 ![Sprint 4 component diagram drawio](https://user-images.githubusercontent.com/101238947/172082104-8ed39114-9a93-4d0a-8ab3-ca598a768530.png)
 
-
-
-## Process View
-
-The process view focuses on the system processes and how they communicate. It takes into account some non-functional requirements, as it is concerned with how the system behaves when running. 
-In our system, we are mainly concerned with the processes involving the users: we are essentially describing the processes that 
-The following **activity diagram** depicts a process view of the system; it shows the processes of the system through activities performed by the system. Activity diagrams are behavioural diagrams.
-
-![current activity diagram drawio (1)](https://user-images.githubusercontent.com/101238947/172074095-4823bcf7-1eb8-4c62-9d8a-9af3fc568665.png)
-
-
-
-## Physical View
-
-The physical view is concerned with the physical aspects of the system: how it is physically distributed, how the distributed parts are physically connected, and how the software is mapped to the hardware. This relates to the system engineer’s point of view of the system.
-
-The following **deployment diagram**, which is a structural diagram, depicts the physical view of our software system:
-
-![deployment diagram drawio](https://user-images.githubusercontent.com/101238947/167224387-a943385c-0006-4d26-b2e0-8583cf588c00.png)
-
-
-## Scenarios or Use Case View
-
-This view uses the use cases (the way that roles interact with the system to achieve goals) to describe the system architecture. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users: for lecturers, that goal is to create a question for an assessment, and for students, that goal is to answer the question created. These goals are the base cases in our use case diagram. The diagram also depicts what use cases are included in those base cases; in other words, the use cases that are required for those base cases to be complete.
-
-![USE CASE ABSO FIN drawio (2)](https://user-images.githubusercontent.com/101238947/172074522-5c3123cd-3f64-4002-b42c-242e7da4501f.png)
 
 
 ## Previous Sprints Software Architecture
